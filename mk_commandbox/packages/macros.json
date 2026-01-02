@@ -1,0 +1,1 @@
+[["polygon.macro", "poly.flip ", "poly.align "], ["action", "action.autoFit "], ["Bevel", "tool.set poly.bevel on"], ["FlipBevel", "poly.flip", "tool.set poly.bevel on"]]
